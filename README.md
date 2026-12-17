@@ -92,8 +92,8 @@ graph TD
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/KhidmatAI.git
-cd KhidmatAI
+git clone https://github.com/httpsasad/ai-services-orchestrator.git
+cd ai-services-orchestrator
 
 # Create and activate virtual environment
 python -m venv .venv
